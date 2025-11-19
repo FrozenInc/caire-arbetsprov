@@ -1,0 +1,56 @@
+{
+    "modelInput": {
+      "vehicles": [
+        {
+          "id": "Ann",
+          "shifts": [
+            {
+              "id": "Ann-2027-02-01",
+              "startLocation": [59.4174074, 17.9700693],
+              "minStartTime": "2027-02-01T09:00:00Z",
+              "maxEndTime": "2027-02-01T17:00:00Z"
+            }
+          ]
+        },
+        {
+          "id": "Lars",
+          "shifts": [
+            {
+              "id": "Lars-2027-02-01",
+              "startLocation": [59.4174074, 17.9700693],
+              "minStartTime": "2027-02-01T09:00:00Z",
+              "maxEndTime": "2027-02-01T17:00:00Z"
+            }
+          ]
+        }
+      ],
+      "visits": [
+        {
+          "id": "Visit A",
+          "location": [59.3156637, 18.2861598],
+          "serviceDuration": "PT1H30M"
+        },
+        {
+          "id": "Visit B",
+          "location": [59.2983997, 17.9613791],
+          "serviceDuration": "PT2H30M"
+        },
+        {
+          "id": "Visit C",
+          "location": [59.2948086, 17.995443],
+          "serviceDuration": "PT1H30M"
+        },
+        {
+          "id": "Visit D",
+          "location": [59.339253, 17.9833254],
+          "serviceDuration": "PT2H00M"
+        },
+        {
+          "id": "Visit E",
+          "location": [59.3664092, 18.0013009],
+          "serviceDuration": "PT2H00M"
+        }
+      ]
+    }
+  }
+  

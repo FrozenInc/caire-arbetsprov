@@ -1,0 +1,144 @@
+{
+    "metadata": {
+      "id": "4f1c1f10-7722-441d-9d96-520b1d2c97d2",
+      "originId": "4f1c1f10-7722-441d-9d96-520b1d2c97d2",
+      "name": "Dataset-2025-11-19T10:44:20.463159199Z",
+      "submitDateTime": "2025-11-19T10:44:20.463159199Z",
+      "startDateTime": "2025-11-19T10:44:27.645187285Z",
+      "activeDateTime": "2025-11-19T10:44:27.727786133Z",
+      "solverStatus": "SOLVING_ACTIVE",
+      "score": "0hard/0medium/-6220soft",
+      "tags": [
+        "system.profile:caire-staging-v1",
+        "system.type:from-request"
+      ],
+      "validationResult": {
+        "summary": "OK"
+      }
+    },
+    "modelOutput": {
+      "vehicles": [
+        {
+          "id": "Ann",
+          "shifts": [
+            {
+              "id": "Ann-2027-02-01",
+              "startTime": "2027-02-01T09:00:00Z",
+              "itinerary": [
+                {
+                  "id": "Visit B 1",
+                  "kind": "VISIT",
+                  "arrivalTime": "2027-02-01T09:26:14Z",
+                  "startServiceTime": "2027-02-01T09:26:14Z",
+                  "departureTime": "2027-02-01T11:56:14Z",
+                  "effectiveServiceDuration": "PT2H30M",
+                  "travelTimeFromPreviousStandstill": "PT26M14S",
+                  "travelDistanceMetersFromPreviousStandstill": 19325,
+                  "minStartTravelTime": "2027-02-01T00:00:00Z"
+                },
+                {
+                  "id": "Visit B 2",
+                  "kind": "VISIT",
+                  "arrivalTime": "2027-02-01T12:04:05Z",
+                  "startServiceTime": "2027-02-01T12:04:05Z",
+                  "departureTime": "2027-02-01T13:34:05Z",
+                  "effectiveServiceDuration": "PT1H30M",
+                  "travelTimeFromPreviousStandstill": "PT7M51S",
+                  "travelDistanceMetersFromPreviousStandstill": 3327,
+                  "minStartTravelTime": "2027-02-01T00:00:00Z"
+                },
+                {
+                  "id": "Visit A",
+                  "kind": "VISIT",
+                  "arrivalTime": "2027-02-01T13:59:11Z",
+                  "startServiceTime": "2027-02-01T13:59:11Z",
+                  "departureTime": "2027-02-01T15:29:11Z",
+                  "effectiveServiceDuration": "PT1H30M",
+                  "travelTimeFromPreviousStandstill": "PT25M6S",
+                  "travelDistanceMetersFromPreviousStandstill": 20536,
+                  "minStartTravelTime": "2027-02-01T00:00:00Z"
+                }
+              ],
+              "metrics": {
+                "totalTravelTime": "PT1H38M4S",
+                "travelTimeFromStartLocationToFirstVisit": "PT26M14S",
+                "travelTimeBetweenVisits": "PT32M57S",
+                "travelTimeFromLastVisitToEndLocation": "PT38M53S",
+                "totalTravelDistanceMeters": 74285,
+                "travelDistanceFromStartLocationToFirstVisitMeters": 19325,
+                "travelDistanceBetweenVisitsMeters": 23863,
+                "travelDistanceFromLastVisitToEndLocationMeters": 31097,
+                "endLocationArrivalTime": "2027-02-01T16:08:04Z"
+              }
+            }
+          ]
+        },
+        {
+          "id": "Lars",
+          "shifts": [
+            {
+              "id": "Lars-2027-02-01",
+              "startTime": "2027-02-01T09:00:00Z",
+              "itinerary": [],
+              "metrics": {
+                "totalTravelTime": "PT0S",
+                "travelTimeFromStartLocationToFirstVisit": "PT0S",
+                "travelTimeBetweenVisits": "PT0S",
+                "travelTimeFromLastVisitToEndLocation": "PT0S",
+                "totalTravelDistanceMeters": 0,
+                "travelDistanceFromStartLocationToFirstVisitMeters": 0,
+                "travelDistanceBetweenVisitsMeters": 0,
+                "travelDistanceFromLastVisitToEndLocationMeters": 0
+              }
+            }
+          ]
+        }
+      ],
+      "unassignedVisits": []
+    },
+    "inputMetrics": {
+      "visits": 3,
+      "visitGroups": 0,
+      "visitDependencies": 0,
+      "mandatoryVisits": 3,
+      "optionalVisits": 0,
+      "vehicles": 2,
+      "vehicleShifts": 2,
+      "visitsWithSla": 0,
+      "movableVisits": 0,
+      "pinnedVisits": 0
+    },
+    "kpis": {
+      "totalTravelTime": "PT1H38M4S",
+      "travelTimeFromStartLocationToFirstVisit": "PT26M14S",
+      "travelTimeBetweenVisits": "PT32M57S",
+      "travelTimeFromLastVisitToEndLocation": "PT38M53S",
+      "totalTravelDistanceMeters": 74285,
+      "travelDistanceFromStartLocationToFirstVisitMeters": 19325,
+      "travelDistanceBetweenVisitsMeters": 23863,
+      "travelDistanceFromLastVisitToEndLocationMeters": 31097,
+      "totalUnassignedVisits": 0,
+      "totalAssignedVisits": 3,
+      "assignedMandatoryVisits": 3,
+      "assignedOptionalVisits": 0,
+      "totalActivatedVehicles": 1,
+      "workingTimeFairnessPercentage": 0
+    },
+    "run": {
+      "id": "4f1c1f10-7722-441d-9d96-520b1d2c97d2",
+      "originId": "4f1c1f10-7722-441d-9d96-520b1d2c97d2",
+      "name": "Dataset-2025-11-19T10:44:20.463159199Z",
+      "submitDateTime": "2025-11-19T10:44:20.463159199Z",
+      "startDateTime": "2025-11-19T10:44:27.645187285Z",
+      "activeDateTime": "2025-11-19T10:44:27.727786133Z",
+      "solverStatus": "SOLVING_ACTIVE",
+      "score": "0hard/0medium/-6220soft",
+      "tags": [
+        "system.profile:caire-staging-v1",
+        "system.type:from-request"
+      ],
+      "validationResult": {
+        "summary": "OK"
+      }
+    }
+  }

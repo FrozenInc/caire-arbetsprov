@@ -1,0 +1,18 @@
+{
+    "id": "4f1c1f10-7722-441d-9d96-520b1d2c97d2",
+    "parentId": null,
+    "originId": "4f1c1f10-7722-441d-9d96-520b1d2c97d2",
+    "name": "Dataset-2025-11-19T10:44:20.463159199Z",
+    "submitDateTime": "2025-11-19T10:44:20.463159199Z",
+    "startDateTime": null,
+    "activeDateTime": null,
+    "completeDateTime": null,
+    "shutdownDateTime": null,
+    "solverStatus": "SOLVING_SCHEDULED",
+    "score": null,
+    "tags": [
+      "system.profile:caire-staging-v1",
+      "system.type:from-request"
+    ],
+    "validationResult": null
+  }
